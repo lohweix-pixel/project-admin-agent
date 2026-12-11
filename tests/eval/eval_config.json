@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "tool_trajectory_avg_score": 0.9,
+    "response_match_score": 0.7,
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-2.5-pro",
+        "num_samples": 3
+      }
+    }
+  }
+}
