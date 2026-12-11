@@ -1,0 +1,98 @@
+{
+  "project_id": "ATLAS-2026",
+  "project_name": "Project Atlas — Customer Portal Modernization",
+  "organization": "Acme Cloud (Synthetic Demo)",
+  "reference_date": "2026-12-11",
+  "stakeholders": [
+    {
+      "name": "Maya Chen",
+      "role": "Delivery Lead",
+      "email": "maya.chen@example.com"
+    },
+    {
+      "name": "David Patel",
+      "role": "Backend Tech Lead",
+      "email": "david.patel@example.com"
+    },
+    {
+      "name": "Priya Nair",
+      "role": "Security Architect",
+      "email": "priya.nair@example.com"
+    },
+    {
+      "name": "Sam Rivera",
+      "role": "QA Lead",
+      "email": "sam.rivera@example.com"
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "DEL-101",
+      "title": "API Gateway Rate-Limit Policy",
+      "owner": "David Patel",
+      "workstream": "Platform",
+      "due_date": "2026-12-08",
+      "status": "in_progress",
+      "notes": "Waiting on load-test baseline from staging cluster."
+    },
+    {
+      "id": "DEL-102",
+      "title": "SSO Federation Threat Model",
+      "owner": "Priya Nair",
+      "workstream": "Security",
+      "due_date": "2026-12-09",
+      "status": "blocked",
+      "notes": "Blocked pending vendor confirmation on SAML attribute mapping."
+    },
+    {
+      "id": "DEL-103",
+      "title": "Checkout Regression Test Suite",
+      "owner": "Sam Rivera",
+      "workstream": "Quality",
+      "due_date": "2026-12-15",
+      "status": "in_progress",
+      "notes": "82% of P0 scenarios automated."
+    },
+    {
+      "id": "DEL-104",
+      "title": "Cutover Runbook Draft",
+      "owner": "Maya Chen",
+      "workstream": "Release",
+      "due_date": "2026-12-04",
+      "status": "completed",
+      "notes": "Reviewed and signed off during weekly sync."
+    }
+  ],
+  "action_items": [
+    {
+      "id": "ACT-001",
+      "title": "Share staging latency histogram with Platform team",
+      "owner": "Sam Rivera",
+      "due_date": "2026-12-12",
+      "priority": "medium",
+      "status": "open",
+      "source": "Weekly Sync 2026-12-07"
+    },
+    {
+      "id": "ACT-002",
+      "title": "Escalate SAML attribute mapping gap to vendor TAM",
+      "owner": "Priya Nair",
+      "due_date": "2026-12-10",
+      "priority": "high",
+      "status": "open",
+      "source": "Security Review 2026-12-08"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "BLK-001",
+      "title": "Vendor SAML attribute mapping delayed",
+      "workstream": "Security",
+      "severity": "high",
+      "owner": "Priya Nair",
+      "impact": "Blocks SSO integration testing and release gate G2.",
+      "status": "open",
+      "escalated": false
+    }
+  ]
+}
