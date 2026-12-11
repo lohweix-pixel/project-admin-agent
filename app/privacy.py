@@ -12,7 +12,9 @@ _REDACTION_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("CREDIT_CARD", re.compile(r"\b(?:\d[ -]*?){13,16}\b")),
     (
         "PHONE",
-        re.compile(r"(?<!\w)(?:\+?\d{1,3}[\s.-]?)?(?:\(\d{3}\)|\d{3})[\s.-]?\d{3}[\s.-]?\d{4}(?!\w)"),
+        re.compile(
+            r"(?<!\w)(?:\+?\d{1,3}[\s.-]?)?(?:\(\d{3}\)|\d{3})[\s.-]?\d{3}[\s.-]?\d{4}(?!\w)"
+        ),
     ),
     ("API_KEY", re.compile(r"\b(?:AIza[0-9A-Za-z_-]{20,}|sk-[A-Za-z0-9]{16,})\b")),
     ("BEARER_TOKEN", re.compile(r"(?i)\bbearer\s+[A-Za-z0-9._~+/=-]{12,}\b")),
